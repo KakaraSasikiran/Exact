@@ -6,7 +6,7 @@ export default defineConfig({
     use:{
         headless:false,
         // baseURL:'https://demowebshop.tricentis.com/',
-        // storageState:'hello.json'
+        storageState:'world.json'
     },
     reporter:'html',
     projects:[{
