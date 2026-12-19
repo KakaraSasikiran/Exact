@@ -1,0 +1,19 @@
+locators:-
+Handling Tabs:-
+Handling Windows:-
+Handling frames:-
+storagestate:-
+pom:-No
+custom fixtures:-No
+locator chaining:- No
+upload and download:-No
+screenshot:-No
+keyboard and mouse actions:-No
+===========
+pom: Page Object model
+=> differntiate business logic and actual methods=>own custom methods
+
+1. Google:- navigateUrl()
+2. About:- clickAbout()
+3. Store:- clickStore()
+========
